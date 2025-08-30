@@ -16,12 +16,5 @@ alias lt="l --tree --level=2" # List files in a tree format
 # Git
 alias gc="git commit -m"
 
-# Detect which `ls` flavor is in use
-if ls --color > /dev/null 2>&1; then # GNU `ls`
-	colorflag="--color"
-else # OS X `ls`
-	colorflag="-G"
-fi
-
 # Code editor
 alias withcode="EDITOR='code -w'"

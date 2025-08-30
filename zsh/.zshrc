@@ -8,12 +8,12 @@ export PATH="$HOME/.local/bin:$PATH"
 
 ## Load custom aliases and functions (ZSH-compatible way)
 # Skip if running in VS Code terminal to prevent issues
-if [[ "$TERM_PROGRAM" != "vscode" ]] && [[ -n "$PS1" ]]; then
+# if [[ "$TERM_PROGRAM" != "vscode" ]] && [[ -n "$PS1" ]]; then
     for file in ~/.{aliases,functions,extra}; do
         [[ -r "$file" && -f "$file" ]] && source "$file"
     done
     unset file
-fi
+# fi
 
 # Load ZSH autocompletion
 [[ -f /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh ]] && source /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
