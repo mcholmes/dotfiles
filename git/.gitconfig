@@ -1,0 +1,45 @@
+[user]
+	name = Mike Holmes
+
+# Include a different Git config for work remotes
+# The first character of the name is removed, as there are different cases and prefixes between different Orgs.
+[includeIf "hasconfig:remote.*.url:git@github.com:*ainsbury*/**/*"]
+	path = .work.gitconfig
+
+[include]
+	path = .aliases.gitconfig
+  	path = .personal.gitconfig
+
+[core]
+	
+	trustctime = false # Make `git rebase` safer on Mac http://www.git-tower.com/blog/make-git-rebase-safe-on-osx/
+	
+	editor = code --wait
+
+	excludesfile = $HOME/.gitignore
+
+# [diff "sopsdiffer"]
+# 	textconv = sops -d
+
+[pull]
+	# Prevent merge commits from being created during git pull.
+	# Keeps the commit history linear and easier to follow.
+	ff = only 
+[init]
+	defaultBranch = main
+[credential]
+	helper = /usr/local/share/gcm-core/git-credential-manager
+[diff]
+  tool = vscode
+[difftool "vscode"]
+  cmd = code --wait --diff $LOCAL $REMOTE
+[merge]
+  tool = vscode
+[mergetool "vscode"]
+  cmd = code --wait $MERGED
+
+
+[push]
+	default = simple
+	followTags = true
+	autoSetupRemote = true
