@@ -11,12 +11,14 @@
   	path = .personal.gitconfig
 
 [core]
-	
 	trustctime = false # Make `git rebase` safer on Mac http://www.git-tower.com/blog/make-git-rebase-safe-on-osx/
 	
 	editor = code --wait
 
 	excludesfile = $HOME/.gitignore
+
+[credential]
+	helper = /usr/local/share/gcm-core/git-credential-manager
 
 # [diff "sopsdiffer"]
 # 	textconv = sops -d
@@ -25,21 +27,24 @@
 	# Prevent merge commits from being created during git pull.
 	# Keeps the commit history linear and easier to follow.
 	ff = only 
-[init]
-	defaultBranch = main
-[credential]
-	helper = /usr/local/share/gcm-core/git-credential-manager
-[diff]
-  tool = vscode
-[difftool "vscode"]
-  cmd = code --wait --diff $LOCAL $REMOTE
-[merge]
-  tool = vscode
-[mergetool "vscode"]
-  cmd = code --wait $MERGED
-
 
 [push]
 	default = simple
 	followTags = true
 	autoSetupRemote = true
+
+[init]
+	defaultBranch = main
+
+[diff]
+  tool = vscode
+
+[difftool "vscode"]
+  cmd = code --wait --diff $LOCAL $REMOTE
+
+[merge]
+  tool = vscode
+
+[mergetool "vscode"]
+  cmd = code --wait $MERGED
+  
