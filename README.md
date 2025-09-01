@@ -1,19 +1,34 @@
-# Dotfiles
+# 🏡 Dotfiles 
 
-Version control for Mac setup.
+Configurations for my Mac, managed by git and [GNU Stow](https://www.gnu.org/software/stow).
 
-## Usage
-Pull the repository and its submodules...
+## 📦 Installation
+
+Clone the repository and give execute permissions to the bootstrap script.
 
 ```bash
 git clone git@github.com:mcholmes/dotfiles.git ~
-cd dotfiles
-stow --target=$HOME zsh git # plus whatever else you'd like
+cd ~/dotfiles
+chmod +x ./bootstrap.sh
 ```
 
-## Maintenance
+## 🚀 Usage
 
-To keep the dotfiles up to date, without local changes:
+Either run everything:
+
+```bash
+./bootstrap.sh
+```
+
+Or selectively run:
+
+```bash
+stow -v zsh git karabiner # plus whatever else you'd like
+```
+
+## ⚙️ Maintenance
+
+To reset based on the remote repo:
 
 ```bash
 git pull
@@ -21,6 +36,6 @@ git pull
 
 If there are local changes, you'll have to stash them first before pulling.
 
-## Credits
+## 📝 Credits
 
 Inspired (/copied) from Curtis Bridges' setup: https://github.com/curtisbridges/dotfiles/
