@@ -1,0 +1,71 @@
+# TODO: split this into general, work, personal etc
+
+# Taps
+tap "bearer/tap"                    # Required for bearer security scanner
+tap "dbt-labs/dbt"                  # Required for dbt-postgres
+tap "microsoft/git"                 # Required for Git Credential Manager
+tap "sergiobenitez/osxct"           # Required for ARM cross-compiling toolchain (Rust on Kindle)
+
+# Brews (core unless otherwise noted)
+brew "libpng"                        # PNG image compression library
+brew "jpeg-xl"                       # JPEG XL image format support
+brew "aom"                           # AV1 video codec library
+brew "sergiobenitez/osxct/arm-linux-gnueabihf-binutils"  # GNU binutils for ARM cross-compilation
+brew "node"                          # JavaScript runtime (Node.js)
+brew "bitwarden-cli"                 # Bitwarden password manager CLI
+brew "glib"                          # Core library for GNOME and Linux apps
+brew "duckdb"                        # In-process analytical SQL OLAP database
+brew "eza"                           # Modern replacement for `ls`
+brew "unbound"                       # DNS resolver library and daemon
+brew "harfbuzz"                      # Text shaping engine (fonts, glyphs, rendering)
+brew "openjpeg"                      # JPEG 2000 image format library
+brew "pango"                         # Text layout/rendering library
+brew "tesseract"                     # OCR engine
+brew "ffmpeg"                        # Video/audio processing tool
+brew "fzf"                           # Fuzzy finder
+brew "gh"                            # GitHub CLI
+brew "ghostscript"                   # PostScript/PDF interpreter
+brew "git"                           # Source control
+brew "gnupg"                         # GPG encryption/signing
+brew "uv"                            # Fast Python package installer/runner
+brew "hatch"                         # Python project manager/packager
+brew "imagemagick"                   # Image manipulation toolkit
+brew "jupyterlab"                    # Interactive notebook environment
+brew "mas"                           # Mac App Store CLI
+brew "parallel"                      # Run jobs in parallel
+brew "pillow"                        # Python Imaging Library fork
+brew "pngcrush"                      # PNG optimizer
+brew "poppler"                       # PDF rendering and text extraction
+brew "pre-commit"                    # Git hook manager
+brew "rust"                          # Rust toolchain
+brew "shellcheck"                    # Shell script static analysis
+brew "shfmt"                         # Shell script formatter
+brew "stow"                          # Symlink manager (dotfiles)
+brew "textract"                      # Text extraction from docs
+brew "watch"                         # Run commands repeatedly
+brew "wavpack"                       # Audio compression format
+brew "bearer/tap/bearer"             # Security/privacy static analysis tool
+brew "dbt-labs/dbt/dbt-postgres"     # dbt (Postgres adapter)
+
+# Casks (core unless otherwise noted)
+cask "calibre"                       # E-book management
+cask "displaylink"                   # DisplayLink driver
+cask "epic-games"                    # Epic Games launcher
+cask "firefox"                       # Web browser
+cask "microsoft/git/git-credential-manager"  # Git Credential Manager
+cask "google-drive"                  # Drive sync client
+cask "iterm2"                        # Terminal emulator
+cask "itsycal"                       # Menu bar calendar
+cask "karabiner-elements"            # Keyboard customization
+cask "logitech-options"              # Mouse/keyboard customization
+cask "macsvg"                        # SVG editor
+cask "obsidian"                      # Knowledge management / notes
+cask "raspberry-pi-imager"           # Raspberry Pi image flasher
+cask "rectangle"                     # Window manager
+cask "spotify"                       # Music streaming
+cask "steam"                         # Gaming platform
+cask "sublime-text"                  # Text editor
+cask "visual-studio-code"            # Code editor
+cask "warp"                          # Warp terminal
+cask "whatsapp"                      # WhatsApp desktop client
+cask "zoom"                          # Video conferencing

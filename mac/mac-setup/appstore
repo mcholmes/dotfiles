@@ -1,0 +1,7 @@
+# Requires Brew to have `mas` installed 
+mas "AdGuard for Safari", id: 1440147259
+mas "Bitwarden", id: 1352778147
+mas "Hush", id: 1544743900
+mas "reMarkable", id: 1276493162
+mas "Smart Keyword Search", id: 1541221580
+mas "Todoist", id: 585829637
