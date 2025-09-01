@@ -13,6 +13,6 @@ done
 
 echo "✨ Dotfiles bootstrap complete!"
 
-# TODO: ssh, docker, sqlmesh, karabiner, rectangle
+# TODO: ssh, docker, sqlmesh, rectangle
 # TODO: use atuin for history?
 # This guy's is great - https://github.com/curtisbridges/dotfiles/tree/main
