@@ -4,18 +4,16 @@
 # Include a different Git config for work remotes
 # The first character of the name is removed, as there are different cases and prefixes between different Orgs.
 [includeIf "hasconfig:remote.*.url:git@github.com:*ainsbury*/**/*"]
-	path = .gitconfig.work
+	path = gitconfig.work
 
 [include]
-	path = .gitconfig.aliases
-  	path = .gitconfig.personal
+	path = gitconfig.aliases
+  	path = gitconfig.personal
 
 [core]
 	trustctime = false # Make `git rebase` safer on Mac http://www.git-tower.com/blog/make-git-rebase-safe-on-osx/
 	
 	editor = code --wait
-
-	excludesfile = $HOME/.gitignore
 
 [credential]
 	helper = /usr/local/share/gcm-core/git-credential-manager

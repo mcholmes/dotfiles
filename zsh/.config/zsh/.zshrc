@@ -9,10 +9,8 @@ export PATH="$HOME/.local/bin:$PATH"
 ## Load custom aliases and functions (ZSH-compatible way)
 # Skip if running in VS Code terminal to prevent issues
 # if [[ "$TERM_PROGRAM" != "vscode" ]] && [[ -n "$PS1" ]]; then
-    for file in ~/.{aliases,functions,extra}; do
-        [[ -r "$file" && -f "$file" ]] && source "$file"
-    done
-    unset file
+source $ZDOTDIR/aliases.zsh
+source $ZDOTDIR/functions.zsh
 # fi
 
 # Load ZSH autocompletion
