@@ -4,7 +4,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-PACKAGES=(git zsh karabiner rectangle)
+PACKAGES=(stow git zsh karabiner rectangle)
 
 for package in "${PACKAGES[@]}"; do
     echo "✨ Bootstrapping $package..."
@@ -15,7 +15,3 @@ echo "✨ Dotfiles bootstrap complete!"
 
 # TODO: ssh, docker, sqlmesh
 # TODO: use atuin for history?
-# This guy's is great - https://github.com/curtisbridges/dotfiles/tree/main
-
-
-

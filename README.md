@@ -1,4 +1,6 @@
-# 🏡 Dotfiles 
+<!-- TODO:  update instructions with mac setup -->
+
+# 🏡 Dotfiles
 
 Configurations for my Mac, managed by git and [GNU Stow](https://www.gnu.org/software/stow).
 
@@ -39,3 +41,4 @@ If there are local changes, you'll have to stash them first before pulling.
 ## 📝 Credits
 
 Inspired (/copied) from Curtis Bridges' setup: https://github.com/curtisbridges/dotfiles/
+
