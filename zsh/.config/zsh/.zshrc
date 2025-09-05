@@ -18,3 +18,6 @@ source $ZDOTDIR/functions.zsh
 
 # Load Starship
 eval "$(starship init zsh)"
+
+# Load Atuin
+eval "$(atuin init zsh)"
