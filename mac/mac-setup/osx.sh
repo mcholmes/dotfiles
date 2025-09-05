@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -eu
+
 if [ "$(uname)" != "Darwin" ]; then
   echo "Not on MacOS, exiting..."
   exit 1

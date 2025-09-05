@@ -14,4 +14,4 @@ done
 echo "✨ Dotfiles bootstrap complete!"
 
 # TODO: ssh, docker, sqlmesh
-# TODO: use atuin for history?
+# TODO: not yet installed: atuin (history)  

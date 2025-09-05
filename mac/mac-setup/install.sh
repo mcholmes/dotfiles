@@ -29,8 +29,9 @@ echo "Installed Homebrew packages."
 brew bundle install --file=appstore
 echo "Installed Mac App Store applications."
 
-brew bundle install --file=vscode
-echo "Installed Visual Studio Code extensions."
+# Using vscode's sync feature instead
+# brew bundle install --file=vscode
+# echo "Installed Visual Studio Code extensions."
 
 brew cleanup
 echo "Finished Homebrewing."
