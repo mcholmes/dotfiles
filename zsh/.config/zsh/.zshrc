@@ -15,3 +15,6 @@ source $ZDOTDIR/functions.zsh
 
 # Load ZSH autocompletion
 [[ -f /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh ]] && source /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+
+# Load Starship
+eval "$(starship init zsh)"

@@ -1,3 +1,5 @@
+alias zconf="open $ZDOTDIR"
+
 # Easier navigation
 alias ..="cd .."
 alias ...="cd ../.."
@@ -23,3 +25,4 @@ alias gc="git commit -m"
 
 # Code editor
 alias withcode="EDITOR='code -w'"
+
