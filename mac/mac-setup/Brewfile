@@ -40,6 +40,7 @@ brew "pre-commit"                    # Git hook manager
 brew "rust"                          # Rust toolchain
 brew "shellcheck"                    # Shell script static analysis
 brew "shfmt"                         # Shell script formatter
+brew "starship"                      # Shell prompt customisation
 brew "stow"                          # Symlink manager (dotfiles)
 brew "textract"                      # Text extraction from docs
 brew "watch"                         # Run commands repeatedly
