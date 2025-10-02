@@ -7,6 +7,42 @@
                         "description": "Map F7/F8/F9 to desktop navigation + Mission Control",
                         "manipulators": [
                             {
+                                "from": { "consumer_key_code": "scan_previous_track" },
+                                "to": [
+                                    {
+                                        "key_code": "left_arrow",
+                                        "modifiers": ["control"]
+                                    }
+                                ],
+                                "type": "basic"
+                            },
+                            {
+                                "from": { "consumer_key_code": "scan_next_track" },
+                                "to": [
+                                    {
+                                        "key_code": "right_arrow",
+                                        "modifiers": ["control"]
+                                    }
+                                ],
+                                "type": "basic"
+                            },
+                            {
+                                "from": { "consumer_key_code": "play_or_pause" },
+                                "to": [
+                                    {
+                                        "key_code": "up_arrow",
+                                        "modifiers": ["control"]
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Map F7/F8/F9 to desktop navigation + Mission Control",
+                        "enabled": false,
+                        "manipulators": [
+                            {
                                 "from": { "key_code": "f7" },
                                 "to": [
                                     {
@@ -44,6 +80,15 @@
                 {
                     "identifiers": { "is_keyboard": true },
                     "ignore": true
+                },
+                {
+                    "identifiers": {
+                        "is_keyboard": true,
+                        "is_pointing_device": true,
+                        "product_id": 2612,
+                        "vendor_id": 13364
+                    },
+                    "ignore": false
                 }
             ],
             "name": "Default profile",
