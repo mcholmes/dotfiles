@@ -17,6 +17,9 @@ alias l3="eza --tree --level=3"
 alias la="eza -lh --icons --git -a --no-user --group-directories-first" # List all, colorized, long format
 alias ld="la --only-dirs" # Only directories
 
+# Easier directory creation
+alias mkcd="mkd"
+
 # File manipulation
 alias rmr="rm -r"
 
