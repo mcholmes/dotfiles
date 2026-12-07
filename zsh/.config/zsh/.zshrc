@@ -21,3 +21,6 @@ eval "$(starship init zsh)"
 
 # Load Atuin
 eval "$(atuin init zsh)"
+
+# 1password plugins (e.g. AWS)
+[ -f "$HOME/.config/op/plugins.sh" ] && source "$HOME/.config/op/plugins.sh"
