@@ -27,3 +27,11 @@ eval "$(atuin init zsh)"
 
 # Docker (Colima)
 export DOCKER_HOST="unix://$HOME/.config/colima/default/docker.sock"
+
+# pnpm
+export PNPM_HOME="/Users/mike.holmes/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
