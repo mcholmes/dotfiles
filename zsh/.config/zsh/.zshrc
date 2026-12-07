@@ -13,7 +13,8 @@ source $ZDOTDIR/aliases.zsh
 source $ZDOTDIR/functions.zsh
 # fi
 
-# Load ZSH autocompletion
+# Load zsh-autocomplete (live completion menu). It sets up the completion system itself,
+# so there is no compinit call here. Must come before any compdef.
 [[ -f /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh ]] && source /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 
 # Load Starship
@@ -29,13 +30,13 @@ eval "$(atuin init zsh)"
 
 # Right-arrow accepts the next word of the suggestion, Tab accepts the whole suggestion.
 # With no suggestion at the end of the line they behave as normal: Right moves the cursor and
-# Tab completes (zsh's default Tab widget, expand-or-complete).
+# Tab completes with zsh-autocomplete's own Tab widget (complete-word).
 _suggestion_showing() { (( CURSOR == $#BUFFER )) && [[ -n $POSTDISPLAY ]] }
 _right_accept_word_or_move() {
   if _suggestion_showing; then zle forward-word; else zle forward-char; fi
 }
 _tab_accept_or_complete() {
-  if _suggestion_showing; then zle autosuggest-accept; else zle expand-or-complete; fi
+  if _suggestion_showing; then zle autosuggest-accept; else zle complete-word; fi
 }
 zle -N _right_accept_word_or_move
 zle -N _tab_accept_or_complete
