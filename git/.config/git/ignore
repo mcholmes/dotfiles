@@ -15,6 +15,10 @@
 # Private files #
 .env
 
+# IDE files #
+.vscode
+pyrightconfig.json
+
 # Temporary files #
 *.swp
 *.swo
@@ -32,7 +36,6 @@
  
 # Logs and databases #
 *.log
-*.sql
 *.sqlite
 *.db
  
@@ -46,3 +49,4 @@ Thumbs.db
 # Files that might appear on external disks
 .Spotlight-V100
 .Trashes
+**/.claude/settings.local.json

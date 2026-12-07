@@ -21,3 +21,17 @@ eval "$(starship init zsh)"
 
 # Load Atuin
 eval "$(atuin init zsh)"
+
+# 1password plugins (e.g. AWS)
+[ -f "$HOME/.config/op/plugins.sh" ] && source "$HOME/.config/op/plugins.sh"
+
+# Docker (Colima)
+export DOCKER_HOST="unix://$HOME/.config/colima/default/docker.sock"
+
+# pnpm
+export PNPM_HOME="/Users/mike.holmes/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end

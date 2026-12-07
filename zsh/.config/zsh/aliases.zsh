@@ -17,6 +17,9 @@ alias l3="eza --tree --level=3"
 alias la="eza -lh --icons --git -a --no-user --group-directories-first" # List all, colorized, long format
 alias ld="la --only-dirs" # Only directories
 
+# Easier directory creation
+alias mkcd="mkd"
+
 # File manipulation
 alias rmr="rm -r"
 
@@ -26,3 +29,10 @@ alias gc="git commit -m"
 # Code editor
 alias withcode="EDITOR='code -w'"
 
+# Unity Gateway
+alias ccode="ug claude"
+alias ugpi="ug pi --model databricks/system.ai.glm-5-3"
+alias pi=ugpi
+
+# Octo CLI
+alias uro="uv run octo"
