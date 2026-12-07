@@ -43,6 +43,7 @@ brew "stow"                          # Symlink manager (dotfiles)
 brew "textract"                      # Text extraction from docs
 brew "watch"                         # Run commands repeatedly
 brew "wavpack"                       # Audio compression format
+brew "zsh-autosuggestions"           # Inline history suggestions for zsh
 brew "bearer/tap/bearer"             # Security/privacy static analysis tool
 brew "dbt-labs/dbt/dbt-postgres"     # dbt (Postgres adapter)
 

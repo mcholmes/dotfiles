@@ -22,6 +22,11 @@ eval "$(starship init zsh)"
 # Load Atuin
 eval "$(atuin init zsh)"
 
+# Load zsh-autosuggestions (inline suggestions; right-arrow accepts)
+# `atuin init` above registers an "atuin" strategy, so suggestions come from Atuin history
+# Must come after widgets are bound (e.g. by Atuin above)
+[[ -f /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh ]] && source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+
 # 1password plugins (e.g. AWS)
 [ -f "$HOME/.config/op/plugins.sh" ] && source "$HOME/.config/op/plugins.sh"
 
