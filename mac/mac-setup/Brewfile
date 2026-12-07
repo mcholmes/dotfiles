@@ -12,8 +12,6 @@ brew "jpeg-xl"                       # JPEG XL image format support
 brew "aom"                           # AV1 video codec library
 brew "sergiobenitez/osxct/arm-linux-gnueabihf-binutils"  # GNU binutils for ARM cross-compilation
 brew "node"                          # JavaScript runtime (Node.js)
-brew "bitwarden-cli"                 # Bitwarden password manager CLI
-brew "glib"                          # Core library for GNOME and Linux apps
 brew "duckdb"                        # In-process analytical SQL OLAP database
 brew "eza"                           # Modern replacement for `ls`
 brew "unbound"                       # DNS resolver library and daemon
@@ -49,10 +47,6 @@ brew "bearer/tap/bearer"             # Security/privacy static analysis tool
 brew "dbt-labs/dbt/dbt-postgres"     # dbt (Postgres adapter)
 
 # Casks (core unless otherwise noted)
-cask "calibre"                       # E-book management
-cask "displaylink"                   # DisplayLink driver
-cask "epic-games"                    # Epic Games launcher
-cask "firefox"                       # Web browser
 cask "microsoft/git/git-credential-manager"  # Git Credential Manager
 cask "google-drive"                  # Drive sync client
 cask "iterm2"                        # Terminal emulator
@@ -61,7 +55,6 @@ cask "karabiner-elements"            # Keyboard customization
 cask "logitech-options"              # Mouse/keyboard customization
 cask "macsvg"                        # SVG editor
 cask "obsidian"                      # Knowledge management / notes
-cask "raspberry-pi-imager"           # Raspberry Pi image flasher
 cask "rectangle"                     # Window manager
 cask "spotify"                       # Music streaming
 cask "steam"                         # Gaming platform
