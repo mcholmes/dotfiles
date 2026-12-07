@@ -4,7 +4,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-PACKAGES=(stow git zsh karabiner rectangle docker)
+PACKAGES=(stow git zsh karabiner rectangle docker atuin)
 
 for package in "${PACKAGES[@]}"; do
     echo "✨ Bootstrapping $package..."
