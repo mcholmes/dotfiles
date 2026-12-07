@@ -21,6 +21,10 @@ for dir in "${xdg_dirs[@]}"; do
   fi
 done
 
+# App-specific XDG overrides
+# ------------------------------------------------------------------------------
+export DOCKER_CONFIG=$XDG_CONFIG_HOME/docker
+
 # Set $ZDOTDIR here. All other Zsh related configuration happens there.
 # ------------------------------------------------------------------------------
 export ZDOTDIR=${ZDOTDIR:-$XDG_CONFIG_HOME/zsh}

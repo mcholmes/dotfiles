@@ -1,0 +1,6 @@
+# DOCKER_CONFIG points at this stowed directory, so Docker writes its state,
+# token seed, buildx data, contexts and CLI plugin binaries here.
+# Track config.json only.
+*
+!.gitignore
+!config.json

@@ -24,3 +24,6 @@ eval "$(atuin init zsh)"
 
 # 1password plugins (e.g. AWS)
 [ -f "$HOME/.config/op/plugins.sh" ] && source "$HOME/.config/op/plugins.sh"
+
+# Docker (Colima)
+export DOCKER_HOST="unix://$HOME/.config/colima/default/docker.sock"
