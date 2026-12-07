@@ -38,6 +38,7 @@ brew "pre-commit"                    # Git hook manager
 brew "rust"                          # Rust toolchain
 brew "shellcheck"                    # Shell script static analysis
 brew "shfmt"                         # Shell script formatter
+brew "atuin"                         # Shell history search and sync
 brew "starship"                      # Shell prompt customisation
 brew "stow"                          # Symlink manager (dotfiles)
 brew "textract"                      # Text extraction from docs
