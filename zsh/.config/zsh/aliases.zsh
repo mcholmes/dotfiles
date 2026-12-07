@@ -29,3 +29,10 @@ alias gc="git commit -m"
 # Code editor
 alias withcode="EDITOR='code -w'"
 
+# Unity Gateway
+alias ccode="ug claude"
+alias ugpi="ug pi --model databricks/system.ai.glm-5-3"
+alias pi=ugpi
+
+# Octo CLI
+alias uro="uv run octo"
