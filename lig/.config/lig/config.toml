@@ -1,0 +1,12 @@
+# Lig config: only overrides from the defaults (see `lig config`).
+
+[keys]
+# Tab accepts the highlighted suggestion instead of moving down (default has tab in `next`).
+accept = ["enter", "tab"]
+next = ["down", "ctrl-n"]
+
+[behavior]
+# Atuin owns Ctrl+R; turn off lig's own history so Ctrl+R stays with the shell.
+history = false
+# Up at the top of the popup cycles to the bottom (and vice versa) instead of dismissing it.
+wrap_around = true
