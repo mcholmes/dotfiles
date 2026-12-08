@@ -3,6 +3,7 @@
 # Taps
 tap "bearer/tap"                    # Required for bearer security scanner
 tap "dbt-labs/dbt"                  # Required for dbt-postgres
+tap "kevengoncalves/tap"            # Required for lig
 tap "microsoft/git"                 # Required for Git Credential Manager
 tap "sergiobenitez/osxct"           # Required for ARM cross-compiling toolchain (Rust on Kindle)
 
@@ -44,10 +45,11 @@ brew "stow"                          # Symlink manager (dotfiles)
 brew "textract"                      # Text extraction from docs
 brew "watch"                         # Run commands repeatedly
 brew "wavpack"                       # Audio compression format
-brew "zsh-autocomplete"              # Live type-ahead completion for zsh
+# brew "zsh-autocomplete"            # Live type-ahead completion for zsh (replaced by lig)
 brew "zsh-autosuggestions"           # Inline history suggestions for zsh
 brew "bearer/tap/bearer"             # Security/privacy static analysis tool
 brew "dbt-labs/dbt/dbt-postgres"     # dbt (Postgres adapter)
+brew "kevengoncalves/tap/lig"        # IDE-style popup autocomplete for the terminal
 
 # Casks (core unless otherwise noted)
 cask "microsoft/git/git-credential-manager"  # Git Credential Manager
